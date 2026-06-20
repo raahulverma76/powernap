@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+ xmlns="http://schemas.microsoft.com/appx/appinstaller/2018"
+ Uri="https://YOUR_DOMAIN/power_bi.appinstaller"
+ Version="1.0.0.0">
+
+ <MainPackage
+   Name="com.rahul.powerbi"
+   Publisher="CN=Rahul"
+   Version="1.0.0.0"
+   Uri="https://YOUR_DOMAIN/power_bi.msix"/>
+
+ <UpdateSettings>
+   <OnLaunch HoursBetweenUpdateChecks="1"/>
+ </UpdateSettings>
+
+</AppInstaller>
